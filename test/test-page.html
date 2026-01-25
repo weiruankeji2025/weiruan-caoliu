@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>草榴自动下载助手 - 测试页面</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #e74c3c;
+            border-bottom: 2px solid #e74c3c;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-top: 30px;
+        }
+        .test-section {
+            margin: 20px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #e74c3c;
+        }
+        .magnet-link {
+            word-break: break-all;
+            background: #fff3cd;
+            padding: 10px;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
+        .torrent-link {
+            display: inline-block;
+            padding: 8px 16px;
+            background: #d4edda;
+            border-radius: 4px;
+            margin: 5px 0;
+            text-decoration: none;
+            color: #155724;
+        }
+        .status {
+            margin-top: 20px;
+            padding: 15px;
+            background: #e9ecef;
+            border-radius: 8px;
+        }
+        .status h3 {
+            margin-top: 0;
+            color: #495057;
+        }
+        ul {
+            line-height: 2;
+        }
+        .highlight {
+            background: #ffc107;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+        .note {
+            background: #d1ecf1;
+            border: 1px solid #bee5eb;
+            color: #0c5460;
+            padding: 15px;
+            border-radius: 6px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌿 草榴自动下载助手 - 功能测试页面</h1>
+
+        <div class="note">
+            <strong>📋 测试说明：</strong>
+            <p>本页面用于测试油猴脚本的各项功能。请确保已安装脚本并配置好qBittorrent。</p>
+        </div>
+
+        <h2>测试1: 磁力链接检测</h2>
+        <div class="test-section">
+            <p>以下是一些测试用的磁力链接（非真实资源）：</p>
+
+            <div class="magnet-link">
+                <strong>磁力链接1（带名称）：</strong><br>
+                <a href="magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567&dn=Test_File_001.mp4&tr=udp://tracker.example.com:80">
+                    magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567&dn=Test_File_001.mp4
+                </a>
+            </div>
+
+            <div class="magnet-link">
+                <strong>磁力链接2（无名称）：</strong><br>
+                <a href="magnet:?xt=urn:btih:abcdef0123456789abcdef0123456789abcdef01">
+                    magnet:?xt=urn:btih:abcdef0123456789abcdef0123456789abcdef01
+                </a>
+            </div>
+
+            <div class="magnet-link">
+                <strong>磁力链接3（纯文本）：</strong><br>
+                magnet:?xt=urn:btih:fedcba9876543210fedcba9876543210fedcba98&dn=Test_Video_002.mkv
+            </div>
+        </div>
+
+        <h2>测试2: 种子文件链接检测</h2>
+        <div class="test-section">
+            <p>以下是一些种子文件链接测试：</p>
+
+            <a class="torrent-link" href="https://example.com/files/test1.torrent">📁 test1.torrent</a><br>
+            <a class="torrent-link" href="https://example.com/downloads/movie.torrent">📁 movie.torrent</a><br>
+            <a class="torrent-link" href="/local/path/file.torrent">📁 file.torrent (本地路径)</a>
+        </div>
+
+        <h2>测试3: 混合内容检测</h2>
+        <div class="test-section">
+            <p>这里是一段包含多种链接的混合文本：</p>
+            <p>
+                今天分享一个好资源：<a href="magnet:?xt=urn:btih:1111111111111111111111111111111111111111&dn=Sample_Video.avi">点击下载</a>，
+                或者下载种子文件：<a href="https://example.com/sample.torrent">sample.torrent</a>。
+                另外还有一个备用链接：magnet:?xt=urn:btih:2222222222222222222222222222222222222222&dn=Backup_File.zip
+            </p>
+        </div>
+
+        <div class="status">
+            <h3>📊 功能检查清单</h3>
+            <ul>
+                <li>✅ 页面右下角应出现<span class="highlight">下载工具栏</span>（主按钮+设置按钮）</li>
+                <li>✅ 主按钮上应显示<span class="highlight">检测到的链接数量</span>徽章</li>
+                <li>✅ 磁力链接旁应出现<span class="highlight">📥 下载</span>按钮</li>
+                <li>✅ 种子文件链接旁应出现<span class="highlight">📥 下载</span>按钮</li>
+                <li>✅ 点击设置按钮应弹出<span class="highlight">配置面板</span></li>
+                <li>✅ 点击主按钮应弹出<span class="highlight">批量下载面板</span></li>
+                <li>✅ 「测试连接」按钮应能验证qBittorrent连接状态</li>
+            </ul>
+        </div>
+
+        <h2>配置测试</h2>
+        <div class="test-section">
+            <p><strong>默认配置信息：</strong></p>
+            <ul>
+                <li>qBittorrent地址: <code>http://localhost:8080</code></li>
+                <li>用户名: <code>admin</code></li>
+                <li>密码: <code>adminadmin</code></li>
+            </ul>
+            <p>请确保qBittorrent已启动并开启Web UI后再进行测试。</p>
+        </div>
+
+        <h2>注意事项</h2>
+        <div class="note">
+            <ul>
+                <li>本测试页面中的磁力链接和种子链接均为<strong>测试用途</strong>，非真实资源</li>
+                <li>实际使用时，脚本会在草榴社区页面自动运行</li>
+                <li>如需在本地测试，请将此HTML文件托管在本地服务器或修改脚本的@match规则</li>
+            </ul>
+        </div>
+
+        <footer style="text-align: center; margin-top: 40px; color: #888;">
+            <p>🌿 草榴自动下载助手 v1.0.0</p>
+            <p>署名：草榴自动下载助手</p>
+        </footer>
+    </div>
+</body>
+</html>
