@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         草榴自动下载助手
 // @namespace    https://github.com/weiruankeji2025/weiruan-caoliu
-// @version      1.0.0
+// @version      1.0.1
 // @description  草榴社区BT种子自动下载助手，支持自动检测磁力链接和种子文件，一键添加到qBittorrent下载
 // @author       草榴自动下载助手
 // @match        *://*.t66y.com/*
